@@ -1,0 +1,40 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Raw security logs and packet captures
+*.evtx
+*.pcap
+*.pcapng
+*.log
+
+# Splunk runtime data
+var/
+dispatch/
+fishbucket/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and temporary files
+*.swp
+*~
+*.bak
+*.tmp
+
+# Editor backup files
+*.save
